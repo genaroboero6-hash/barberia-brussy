@@ -59,7 +59,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--green-2);outlin
 .hero{padding:64px 0 28px}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:stretch}.hero-copy{display:flex;flex-direction:column;justify-content:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green-2);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700}.eyebrow::before{content:"";width:34px;height:2px;background:var(--green)}.hero h1{font-family:Oswald,sans-serif;font-size:clamp(3rem,8vw,6.3rem);line-height:.92;letter-spacing:-.02em;margin:14px 0 16px;text-transform:uppercase}.hero h1 span{color:var(--green-2)}.hero p{max-width:620px;color:#bdd0c7;line-height:1.7;font-size:1.03rem}.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}.pill{padding:9px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.035);color:#d4e2db;font-size:.82rem}.hero-art{position:relative;overflow:hidden;border-radius:28px;min-height:340px;background:radial-gradient(circle at 50% 30%,rgba(85,243,155,.22),transparent 27%),linear-gradient(145deg,#0d2419,#07100c 65%);border:1px solid var(--line);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center}.hero-art::before{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(85,243,155,.25);border-radius:50%;box-shadow:0 0 0 28px rgba(85,243,155,.035),0 0 0 56px rgba(85,243,155,.025)}.hero-art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-22deg,transparent 0 18px,rgba(255,255,255,.035) 19px 20px,transparent 21px 39px);opacity:.3}.hero-art img{position:relative;z-index:2;width:58%;max-width:320px;filter:drop-shadow(0 24px 35px rgba(0,0,0,.48));animation:float 5s ease-in-out infinite}.hero-art .stamp{position:absolute;bottom:18px;left:18px;z-index:3;font-family:Oswald,sans-serif;letter-spacing:.12em;font-size:.78rem;color:#cfe7da}.hero-art .stamp b{color:var(--green-2)}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 .section{padding:24px 0 8px}.section-title{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:14px}.section-title h2{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:2rem}.section-title p{color:var(--muted);font-size:.86rem}
-.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.info-card{padding:18px 18px 20px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(16,39,29,.95),rgba(8,20,14,.95));border-radius:18px}.info-card .mini{font-size:.72rem;color:var(--green-2);text-transform:uppercase;letter-spacing:.15em}.info-card h3{font-family:Oswald,sans-serif;margin:6px 0;font-size:1.5rem}.info-card p{color:#b4c8bf;font-size:.9rem;line-height:1.6}
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.info-card{padding:18px 18px 20px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(16,39,29,.95),rgba(8,20,14,.95));border-radius:18px}.info-card .mini{font-size:.72rem;color:var(--green-2);text-transform:uppercase;letter-spacing:.15em}.info-card h3{font-family:Oswald,sans-serif;margin:6px 0;font-size:1.5rem}.info-card p{color:#b4c8bf;font-size:.9rem;line-height:1.6}
 .booking-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}.card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(15,36,26,.97),rgba(7,17,12,.98));border-radius:var(--radius);padding:22px;box-shadow:0 16px 36px rgba(0,0,0,.18)}.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:16px}.kicker{font-size:.7rem;letter-spacing:.17em;text-transform:uppercase;color:var(--green-2)}.card h3{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:1.65rem;margin-top:3px}.small{color:var(--muted);font-size:.82rem;line-height:1.55}
 .date-strip{display:flex;gap:9px;overflow:auto;padding:3px 2px 8px;scrollbar-width:thin}.day{min-width:82px;padding:12px 10px;border-radius:15px;border:1px solid var(--line);background:rgba(255,255,255,.025);color:#dae7e0;cursor:pointer;transition:.18s}.day:hover{border-color:rgba(85,243,155,.45);transform:translateY(-2px)}.day.active{background:linear-gradient(180deg,rgba(24,201,107,.28),rgba(12,91,54,.35));border-color:rgba(85,243,155,.68);box-shadow:0 10px 24px rgba(24,201,107,.12)}.day.disabled{opacity:.38;cursor:not-allowed}.day span{display:block}.day .dow{text-transform:uppercase;font-size:.68rem;color:#9db6a9;letter-spacing:.14em}.day .dom{font-family:Oswald,sans-serif;font-size:1.9rem;margin:1px 0}.day .mon{font-size:.68rem;color:#aac1b5}
 .times{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.time{padding:12px;border-radius:13px;border:1px solid var(--line);background:rgba(255,255,255,.025);color:#dae7e0;cursor:pointer}.time.active{background:linear-gradient(135deg,var(--green-3),#0e4c2f);border-color:rgba(85,243,155,.65)}.time.taken{opacity:.3;cursor:not-allowed;text-decoration:line-through}.closed{padding:14px;border-radius:13px;background:rgba(255,109,114,.06);border:1px solid rgba(255,109,114,.14);color:#ffadb0}
@@ -1288,7 +1288,7 @@ html, body {
       <span class="eyebrow">Barbería · estilo urbano</span>
       <h1>Un corte.<br><span>Tu estilo.</span></h1>
       <p>Reservá con Bruno Pérez, elegí el horario que te sirve y llevate un sistema de fidelidad que premia tus visitas.</p>
-      <div class="hero-meta"><span class="pill">✦ Corte completo · barba + cejas + afeitado</span><span class="pill">✦ Atención personalizada</span><span class="pill">✦ Beneficio cada 3 cortes</span></div>
+      <div class="hero-meta"><span class="pill">✦ Corte normal · Corte + barba</span><span class="pill">✦ Atención personalizada</span><span class="pill">✦ Beneficio cada 3 cortes</span></div>
       <div class="hero-actions">
         <a class="instagram-3d" href="https://www.instagram.com/brussybarber/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Instagram de Brussy Barbería">
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg>
@@ -1305,9 +1305,10 @@ html, body {
   <div class="container">
     <div class="section-title"><div><div class="kicker">Información</div><h2>Antes de reservar</h2></div><p>Horarios actualizados</p></div>
     <div class="info-grid">
-      <article class="info-card"><span class="mini">Corte completo</span><h3>$12.000</h3><p>Corte + barba + perfilado de cejas + afeitado. Incluye terminaciones y peinado. El servicio se registra en tu historial cuando el barbero confirma que fue realizado.</p></article>
+      <article class="info-card"><span class="mini">Corte normal</span><h3>$14.000</h3><p>Corte con terminaciones y peinado. El servicio se registra en tu historial cuando el barbero confirma que fue realizado.</p></article>
+      <article class="info-card"><span class="mini">Corte + barba</span><h3>$15.000</h3><p>Corte + barba + perfilado de cejas + afeitado. Incluye terminaciones y peinado. El servicio se registra en tu historial cuando el barbero confirma que fue realizado.</p></article>
       <article class="info-card"><span class="mini">Corte por semana</span><h3>$10.000</h3><p>Si te cortás una vez por semana, el precio queda en $10.000. La condición la verifica el barbero automáticamente a través de tu historial de cortes.</p></article>
-      <article class="info-card"><span class="mini">Días y horarios</span><h3>Lun–Vie</h3><p>10:00 a 19:00 · Sábados 09:00 a 12:00 y 18:00 a 20:00.</p></article>
+      <article class="info-card"><span class="mini">Días y horarios</span><h3>Lun–Vie</h3><p>09:00 a 15:30 · Sábados 14:30 a 20:00.</p></article>
     </div>
   </div>
 </section>
@@ -1327,10 +1328,11 @@ html, body {
           <div id="timeGrid" class="times"></div>
           <div class="card-head" style="margin-top:18px"><div><div class="kicker">04 · Servicio</div><h3>Elegí tu corte</h3></div></div>
           <div class="services">
-            <button class="service active" id="serviceMain" type="button" onclick="selectService()"><span><strong>Corte completo</strong><small>Corte + barba + cejas + afeitado</small></span><span class="price">$12k<div class="weekly">$10k semanal</div></span></button>
+            <button class="service active" id="serviceMain" type="button" onclick="selectService('normal')"><span><strong>Corte normal</strong><small>Corte + terminaciones y peinado</small></span><span class="price">$14k<div class="weekly">$10k semanal</div></span></button>
+            <button class="service" id="serviceBeard" type="button" onclick="selectService('beard')"><span><strong>Corte + barba</strong><small>Corte + barba + cejas + afeitado</small></span><span class="price">$15k<div class="weekly">$10k semanal</div></span></button>
           </div>
-          <div class="price-box"><div class="price-item selected" id="standardBox"><span>Precio base</span><strong>$12.000</strong></div><div class="price-item" id="weeklyBox"><span>Precio semanal</span><strong>$10.000</strong></div></div>
-          <div class="summary"><div><div class="muted">Precio estimado</div><strong id="bookingPriceNote">$12.000</strong></div><div class="amount" id="bookingPrice">$12.000</div></div>
+          <div class="price-box"><div class="price-item selected" id="standardBox"><span>Precio base</span><strong>$14.000</strong></div><div class="price-item" id="weeklyBox"><span>Precio semanal</span><strong>$10.000</strong></div></div>
+          <div class="summary"><div><div class="muted">Precio estimado</div><strong id="bookingPriceNote">$14.000</strong></div><div class="amount" id="bookingPrice">$14.000</div></div>
           <div class="actions"><button class="btn btn-green" id="requestAppointmentBtn" type="button" onclick="requestAppointment()">Solicitar este turno</button><button class="btn btn-ghost" type="button" onclick="openCustomerPanel()">Ver mis turnos</button></div>
           <div class="flow"><div class="step"><div class="num">1</div><div><b>Reservás</b><span>El turno queda pendiente de confirmación.</span></div></div><div class="step"><div class="num">2</div><div><b>Pagás la seña</b><span>Transferís por Mercado Pago al alias indicado.</span></div></div><div class="step"><div class="num">3</div><div><b>Mandás el comprobante</b><span>WhatsApp abre el chat con Bruno para confirmar.</span></div></div></div>
         </div>
@@ -1399,7 +1401,7 @@ Brussy Barbería · Turnos online con Bruno Pérez · Historial protegido con re
 
 <div class="modal" id="registerModal"><div class="modal-card"><div class="modal-head"><div><div class="kicker">Cuenta</div><h3>Registro / inicio sesión</h3></div><button class="close" onclick="hideModal('registerModal')">×</button></div><div class="modal-actions" style="justify-content:flex-start;margin:0 0 14px"><button class="btn btn-green" type="button" id="accountModeCreate" onclick="setAccountMode('create')">Crear mi cuenta</button><button class="btn btn-ghost" type="button" id="accountModeLogin" onclick="setAccountMode('login')">Iniciar sesión</button></div><p class="small" id="accountModeText" style="margin-bottom:15px">Creá tu cuenta para reservar turnos, consultar tu historial y recibir tus beneficios.</p><div class="form-grid"><div class="field" id="firstNameField"><label>Nombre</label><input id="firstName" placeholder="Bruno" autocomplete="given-name"></div><div class="field" id="lastNameField"><label>Apellido</label><input id="lastName" placeholder="Pérez" autocomplete="family-name"></div><div class="field" id="phoneField"><label>Teléfono</label><input id="phone" inputmode="tel" placeholder="342 555 0105" autocomplete="tel"></div><div class="field" id="dniField"><label>DNI</label><input id="dni" inputmode="numeric" placeholder="12345678"></div></div><p class="error" id="registerError"></p><div class="modal-actions"><button class="btn btn-ghost" onclick="hideModal('registerModal')">Cancelar</button><button class="btn btn-green" id="accountSubmit" onclick="submitAccount()">Crear cuenta y continuar</button></div></div></div>
 <div class="modal" id="barberLoginModal"><div class="modal-card" style="max-width:420px"><div class="modal-head"><div><div class="kicker">Acceso</div><h3>Modo barbero</h3></div><button class="close" onclick="hideModal('barberLoginModal')">×</button></div><p class="small">Introduzca contraseña</p><div class="field" style="margin-top:14px"><label>Contraseña</label><input id="barberPin" type="password" placeholder="Contraseña" autocomplete="current-password"></div><p class="error" id="barberError"></p><div class="modal-actions"><button class="btn btn-ghost" onclick="hideModal('barberLoginModal')">Cancelar</button><button class="btn btn-green" onclick="loginBarber()">Entrar</button></div></div></div>
-<div class="modal" id="manualCutModal"><div class="modal-card" style="max-width:520px"><div class="modal-head"><div><div class="kicker">Historial</div><h3>Registrar corte</h3></div><button class="close" onclick="hideModal('manualCutModal')">×</button></div><div id="manualCutInfo"></div><div class="form-grid" style="margin-top:14px"><div class="field"><label>Fecha</label><input type="date" id="cutDate"></div><div class="field"><label>Hora</label><input type="time" id="cutTime"></div></div><div class="price-box" style="margin-top:14px"><div class="price-item selected"><span>Precio vigente</span><strong id="manualPrice">$12.000</strong></div><div class="price-item" id="manualDiscountBox"><span>Fidelidad</span><strong id="manualDiscount">Sin descuento</strong></div></div><label style="display:flex;gap:9px;align-items:center;margin-top:14px;color:#cfe0d8;font-size:.82rem"><input type="checkbox" id="useReward"> Aplicar 10% del QR ya leído</label><p class="notice">El corte se agregará al historial del cliente y actualizará automáticamente su contador de fidelidad.</p><div class="modal-actions"><button class="btn btn-ghost" onclick="hideModal('manualCutModal')">Cancelar</button><button class="btn btn-green" onclick="saveManualCut()">Registrar corte</button></div></div></div>
+<div class="modal" id="manualCutModal"><div class="modal-card" style="max-width:520px"><div class="modal-head"><div><div class="kicker">Historial</div><h3>Registrar corte</h3></div><button class="close" onclick="hideModal('manualCutModal')">×</button></div><div id="manualCutInfo"></div><div class="services" style="margin-top:14px"><button class="service active" id="manualServiceNormal" type="button" onclick="setManualService('normal')"><span><strong>Corte normal</strong></span><span class="price">$14k</span></button><button class="service" id="manualServiceBeard" type="button" onclick="setManualService('beard')"><span><strong>Corte + barba</strong></span><span class="price">$15k</span></button></div><div class="form-grid" style="margin-top:14px"><div class="field"><label>Fecha</label><input type="date" id="cutDate"></div><div class="field"><label>Hora</label><input type="time" id="cutTime"></div></div><div class="price-box" style="margin-top:14px"><div class="price-item selected"><span>Precio vigente</span><strong id="manualPrice">$14.000</strong></div><div class="price-item" id="manualDiscountBox"><span>Fidelidad</span><strong id="manualDiscount">Sin descuento</strong></div></div><label style="display:flex;gap:9px;align-items:center;margin-top:14px;color:#cfe0d8;font-size:.82rem"><input type="checkbox" id="useReward"> Aplicar 10% del QR ya leído</label><p class="notice">El corte se agregará al historial del cliente y actualizará automáticamente su contador de fidelidad.</p><div class="modal-actions"><button class="btn btn-ghost" onclick="hideModal('manualCutModal')">Cancelar</button><button class="btn btn-green" onclick="saveManualCut()">Registrar corte</button></div></div></div>
 <div class="modal" id="historyModal"><div class="modal-card"><div class="modal-head"><div><div class="kicker">Cliente</div><h3 id="historyModalTitle">Historial</h3></div><button class="close" onclick="hideModal('historyModal')">×</button></div><div id="historyModalBody"></div></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -1410,7 +1412,8 @@ const CONFIG = {
   mpAlias: 'brunoperez.07',
   mpCvu: '0000003100096178942352',
   mpHolder: 'Bruno Nicolas Perez',
-  standardPrice: 12000,
+  standardPrice: 14000,
+  beardPrice: 15000,
   weeklyPrice: 10000,
   depositRate: 0.50,
   weeklyWindowDays: 8,
@@ -1424,14 +1427,21 @@ const CONFIG = {
 };
 const DAYS=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
 const MONTHS=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const SERVICES={
+  normal:{name:'Corte normal',price:CONFIG.standardPrice},
+  beard:{name:'Corte + barba',price:CONFIG.beardPrice}
+};
+function serviceKeyByName(name){ return Object.keys(SERVICES).find(k=>SERVICES[k].name===name)||'normal'; }
 let state = loadState();
 let activeClientId = localStorage.getItem('brussy_active_client') || null;
 let selectedDate = null;
 let selectedTime = null;
+let selectedService = 'normal';
 let barberLogged = sessionStorage.getItem('brussy_barber_logged') === '1';
 let manualClientId = null;
 let manualReward = false;
 let manualAppointmentId = null;
+let manualService = 'normal';
 let clientHasBookedThisSession=false;
 
 let cloudSyncing=false;
@@ -1534,8 +1544,8 @@ async function saveClientToCloud(client){
   }catch(e){throw e;}
 }
 
-async function createAppointmentOnline(client,date,time,price){
-  const body={client_id:client.id,date,time,price,status:'pending',service:'Corte completo'};
+async function createAppointmentOnline(client,date,time,price,serviceName='Corte normal'){
+  const body={client_id:client.id,date,time,price,status:'pending',service:serviceName};
   const rows=await supabaseRequest('appointments',{method:'POST',headers:{'Prefer':'return=representation'},body:JSON.stringify(body)});
   return cloudAppointmentFromRow(rows[0]);
 }
@@ -1650,7 +1660,7 @@ function isWeeklyEligible(clientId){
   const diff=(Date.now()-parseDateTime(last.date,last.time).getTime())/(1000*60*60*24);
   return diff>=0 && diff<=CONFIG.weeklyWindowDays;
 }
-function currentPrice(clientId){ return isWeeklyEligible(clientId)?CONFIG.weeklyPrice:CONFIG.standardPrice; }
+function currentPrice(clientId,serviceKey=selectedService){ return isWeeklyEligible(clientId)?CONFIG.weeklyPrice:(SERVICES[serviceKey]||SERVICES.normal).price; }
 function currentDeposit(clientId){ return Math.round(currentPrice(clientId)*CONFIG.depositRate); }
 function rewardCycle(clientId){ return Math.floor(clientCuts(clientId).length/CONFIG.rewardEvery); }
 function rewardAvailable(clientId){
@@ -1663,8 +1673,8 @@ function fidelityStats(clientId){
 function workingHours(dateStr){
   const d=new Date(dateStr+'T12:00:00'); const day=d.getDay();
   if(day===0) return [];
-  if(day===6) return [['09:00','12:00'],['18:00','20:00']];
-  return [['10:00','19:00']];
+  if(day===6) return [['14:30','20:00']];
+  return [['09:00','15:30']];
 }
 function buildTimes(dateStr){
   const ranges=workingHours(dateStr); if(!ranges.length) return [];
@@ -1722,7 +1732,9 @@ function updateUserStatus(){
   }
 }
 function renderPrice(){
-  const client=getClient(); const weekly=client&&isWeeklyEligible(client); const price=client?currentPrice(client.id):CONFIG.standardPrice;
+  const client=getClient(); const weekly=client&&isWeeklyEligible(client); const base=SERVICES[selectedService].price; const price=client?currentPrice(client.id):base;
+  document.getElementById('standardBox').querySelector('strong').textContent=money(base);
+  document.getElementById('serviceMain').classList.toggle('active',selectedService==='normal'); document.getElementById('serviceBeard').classList.toggle('active',selectedService==='beard');
   document.getElementById('weeklyBox').classList.toggle('selected',!!weekly); document.getElementById('standardBox').classList.toggle('selected',!weekly);
   document.getElementById('bookingPrice').textContent=money(price); document.getElementById('bookingPriceNote').textContent=weekly?'Precio semanal aplicado':'Precio habitual';
 }
@@ -1800,7 +1812,7 @@ async function saveClient(){
 }
 
 function logoutClient(){activeClientId=null;clientHasBookedThisSession=false;localStorage.removeItem('brussy_active_client');localStorage.removeItem('brussy_active_client_data');renderAll();showToast('Sesión de cliente cerrada.');}
-function selectService(){ document.getElementById('serviceMain').classList.add('active'); }
+function selectService(key='normal'){ if(!SERVICES[key])return; selectedService=key; renderPrice(); }
 async function requestAppointment(){
   const client=getClient(); if(!client){openRegister();showToast('Primero registrate o iniciá sesión.');return;}
   /* Un cliente solo puede tener un turno activo a la vez. Esto evita que,
@@ -1816,7 +1828,7 @@ async function requestAppointment(){
   if(!selectedDate||!selectedTime){showToast('Elegí un día y un horario.');return;}
   if(isSlotBlocked(selectedDate,selectedTime)){showToast('Ese horario ya no está disponible. Elegí otro.');selectedTime=null;renderTimes();return;}
   if(isTaken(selectedDate,selectedTime)){showToast('Ese horario ya está ocupado. Elegí otro.');renderTimes();return;}
-  const price=currentPrice(client.id);
+  const price=currentPrice(client.id); const serviceName=SERVICES[selectedService].name;
   try{
     // Revalidar el bloqueo directamente en Supabase justo antes de reservar,
     // así un bloqueo reciente de otro dispositivo no queda desactualizado por el sondeo.
@@ -1825,10 +1837,10 @@ async function requestAppointment(){
     if(isSlotBlocked(selectedDate,selectedTime)){
       selectedTime=null;renderTimes();showToast('Ese horario acaba de ser bloqueado. Elegí otro.');return;
     }
-    const ap=await createAppointmentOnline(client,selectedDate,selectedTime,price);
+    const ap=await createAppointmentOnline(client,selectedDate,selectedTime,price,serviceName);
     state.appointments.push(ap);clientHasBookedThisSession=true;saveState();
     await loadCloudState({quiet:true});
-    const msg=`Hola Bruno! 👋\nSoy *${client.firstName} ${client.lastName}*.\n\nAcabo de solicitar un turno en *Brussy Barbería*:\n\n📅 Día: ${dateLabel(selectedDate)}\n🕐 Hora: ${selectedTime}\n✂️ Servicio: Corte completo\n\n¡Gracias!`;
+    const msg=`Hola Bruno! 👋\nSoy *${client.firstName} ${client.lastName}*.\n\nAcabo de solicitar un turno en *Brussy Barbería*:\n\n📅 Día: ${dateLabel(selectedDate)}\n🕐 Hora: ${selectedTime}\n✂️ Servicio: ${serviceName}\n\n¡Gracias!`;
     window.open(`https://wa.me/${CONFIG.phoneWhatsApp}?text=${encodeURIComponent(msg)}`,'_blank','noopener,noreferrer');
     openCustomerPanel();showToast('Turno creado. Se abrió WhatsApp para avisar a Bruno.');
   }catch(e){
@@ -1863,7 +1875,7 @@ Quiero confirmar mi turno en *Brussy Barbería*:
 
 📅 Día: ${dateLabel(selectedDate)}
 🕐 Hora: ${selectedTime}
-✂️ Servicio: Corte completo
+✂️ Servicio: ${SERVICES[selectedService].name}
 
 
 Adjunto el comprobante de la seña (50% del corte). ¡Gracias!`;
@@ -2126,11 +2138,12 @@ async function onQrSuccess(decodedText){
     qrScanBusy=false;
   }
 }
-function openManualCut(clientId,fromReward=false,appointmentId=null){ manualClientId=clientId;manualReward=fromReward;manualAppointmentId=appointmentId;const c=state.clients.find(x=>x.id===clientId);if(!c)return;document.getElementById('cutDate').value=isoDateLocal(new Date());document.getElementById('cutTime').value=new Date().toTimeString().slice(0,5);document.getElementById('useReward').checked=!!fromReward;document.getElementById('manualCutInfo').innerHTML=`<div class="user-status"><div><strong>${c.firstName} ${c.lastName}</strong><span>${c.phone} · ${clientCuts(c.id).length} corte(s)</span></div></div>`;updateManualPrice();showModal('manualCutModal'); }
-function updateManualPrice(){ const c=state.clients.find(x=>x.id===manualClientId); if(!c)return; const base=currentPrice(c.id); const reward=document.getElementById('useReward').checked; const price=reward?Math.round(base*(1-CONFIG.rewardPercent/100)):base;document.getElementById('manualPrice').textContent=money(price);document.getElementById('manualDiscount').textContent=reward?`-${CONFIG.rewardPercent}%`:'Sin descuento'; }
+function openManualCut(clientId,fromReward=false,appointmentId=null){ manualClientId=clientId;manualReward=fromReward;manualAppointmentId=appointmentId;manualService=appointmentId?serviceKeyByName(state.appointments.find(a=>a.id===appointmentId)?.service):'normal';const c=state.clients.find(x=>x.id===clientId);if(!c)return;document.getElementById('cutDate').value=isoDateLocal(new Date());document.getElementById('cutTime').value=new Date().toTimeString().slice(0,5);document.getElementById('useReward').checked=!!fromReward;document.getElementById('manualCutInfo').innerHTML=`<div class="user-status"><div><strong>${c.firstName} ${c.lastName}</strong><span>${c.phone} · ${clientCuts(c.id).length} corte(s)</span></div></div>`;updateManualPrice();showModal('manualCutModal'); }
+function updateManualPrice(){ const c=state.clients.find(x=>x.id===manualClientId); if(!c)return; const base=currentPrice(c.id,manualService); document.getElementById('manualServiceNormal').classList.toggle('active',manualService==='normal'); document.getElementById('manualServiceBeard').classList.toggle('active',manualService==='beard'); const reward=document.getElementById('useReward').checked; const price=reward?Math.round(base*(1-CONFIG.rewardPercent/100)):base;document.getElementById('manualPrice').textContent=money(price);document.getElementById('manualDiscount').textContent=reward?`-${CONFIG.rewardPercent}%`:'Sin descuento'; }
 document.getElementById('useReward').addEventListener('change',updateManualPrice);
-function saveManualCut(){ const c=state.clients.find(x=>x.id===manualClientId);if(!c)return; const date=document.getElementById('cutDate').value,time=document.getElementById('cutTime').value,reward=document.getElementById('useReward').checked;if(!date||!time){showToast('Completá fecha y hora.');return;} let price=currentPrice(c.id), discountPercent=0, cycle=null; if(reward){price=Math.round(price*(1-CONFIG.rewardPercent/100));discountPercent=CONFIG.rewardPercent;cycle=rewardCycle(c.id); if(!state.rewardRedemptions[c.id]?.[cycle]){if(!state.rewardRedemptions[c.id])state.rewardRedemptions[c.id]={};state.rewardRedemptions[c.id][cycle]={redeemedAt:new Date().toISOString(),discountPercent};}}
-  state.cuts.push({id:uid('cut'),clientId:c.id,date,time,service:'Corte completo',price,discountPercent,rewardCycle:cycle,createdAt:new Date().toISOString()});
+function setManualService(key){ if(!SERVICES[key])return; manualService=key; updateManualPrice(); }
+function saveManualCut(){ const c=state.clients.find(x=>x.id===manualClientId);if(!c)return; const date=document.getElementById('cutDate').value,time=document.getElementById('cutTime').value,reward=document.getElementById('useReward').checked;if(!date||!time){showToast('Completá fecha y hora.');return;} let price=currentPrice(c.id,manualService), discountPercent=0, cycle=null; if(reward){price=Math.round(price*(1-CONFIG.rewardPercent/100));discountPercent=CONFIG.rewardPercent;cycle=rewardCycle(c.id); if(!state.rewardRedemptions[c.id]?.[cycle]){if(!state.rewardRedemptions[c.id])state.rewardRedemptions[c.id]={};state.rewardRedemptions[c.id][cycle]={redeemedAt:new Date().toISOString(),discountPercent};}}
+  state.cuts.push({id:uid('cut'),clientId:c.id,date,time,service:SERVICES[manualService].name,price,discountPercent,rewardCycle:cycle,createdAt:new Date().toISOString()});
   const linked=manualAppointmentId?state.appointments.find(a=>a.id===manualAppointmentId):state.appointments.find(a=>a.clientId===c.id&&a.date===date&&a.time===time&&['pending','confirmed'].includes(a.status)); if(linked){linked.status='completed';linked.completedAt=new Date().toISOString();linked.cutId=state.cuts[state.cuts.length-1].id; updateAppointmentOnline(linked.id,{status:'completed',completed_at:linked.completedAt,cut_id:linked.cutId}).catch(()=>{});}
   hideModal('manualCutModal');manualReward=false;manualClientId=null;manualAppointmentId=null;saveState();showToast('Corte registrado y turno enviado automáticamente al historial.'); }
 async function confirmAppointment(id){const a=state.appointments.find(x=>x.id===id);if(!a)return;const confirmedAt=new Date().toISOString();try{await updateAppointmentOnline(id,{status:'confirmed',confirmed_at:confirmedAt});a.status='confirmed';a.confirmedAt=confirmedAt;saveState();await loadCloudState({quiet:true});showToast('Turno confirmado.');}catch(e){showToast('No se pudo confirmar el turno online.');}}
@@ -2161,8 +2174,50 @@ function renderAllPreserveScroll(){
   renderAll();
   requestAnimationFrame(()=>window.scrollTo(x,y));
 }
+/* Historial de cortes recuperado del respaldo del 02/12/2026 (reconstruido desde los turnos realizados).
+   Se suma UNA sola vez por navegador y solo agrega los cortes que falten (por id), sin pisar ni duplicar nada. */
+const RECOVERED_CUTS=[
+  {"id":"cut_mulvnjlq_by0k19k","clientId":"b06127fd-3dc4-488d-aad2-18b18f0ca181","date":"2026-09-30","time":"12:30","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-09-28T23:27:16.478+00:00"},
+  {"id":"cut_munarw6m_ovnzfex","clientId":"f9683f94-b4ff-4f2a-baff-edef1328fa08","date":"2026-09-30","time":"18:30","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-09-29T23:18:19.822+00:00"},
+  {"id":"cut_mulr8ya5_tqyc6xh","clientId":"84278f04-26e4-4762-b60c-f8873680c680","date":"2026-10-01","time":"11:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-09-28T21:23:57.197+00:00"},
+  {"id":"cut_muucf05a_psq2svs","clientId":"04845c66-a952-4d23-883a-35729a260b49","date":"2026-10-03","time":"11:30","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-04T21:38:40.894+00:00"},
+  {"id":"cut_mvafinhg_d7zlx3d","clientId":"b06127fd-3dc4-488d-aad2-18b18f0ca181","date":"2026-10-09","time":"11:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-16T03:49:48.772+00:00"},
+  {"id":"cut_mvch1ajw_w5frcex","clientId":"532b0c1a-87be-4ff8-af18-f2095870dba0","date":"2026-10-09","time":"17:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-17T14:07:50.444+00:00"},
+  {"id":"cut_mvch13fh_pg5d79l","clientId":"f9683f94-b4ff-4f2a-baff-edef1328fa08","date":"2026-10-15","time":"18:30","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-17T14:07:41.213+00:00"},
+  {"id":"cut_mvh6mt8i_kv8fl3v","clientId":"0bfbee02-bf7f-4fe0-80a6-80817afc0034","date":"2026-10-17","time":"11:30","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-20T21:15:29.539+00:00"},
+  {"id":"cut_mvjojnkz_6jp2246","clientId":"1978207a-4695-4e4f-bbf8-e677ae38b639","date":"2026-10-19","time":"14:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-22T15:12:27.683+00:00"},
+  {"id":"cut_mvmfq7o5_kjyfmih","clientId":"84278f04-26e4-4762-b60c-f8873680c680","date":"2026-10-23","time":"11:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-24T13:28:55.637+00:00"},
+  {"id":"cut_mvmfq3l8_m70jzcj","clientId":"5ec554ff-b27c-4f86-a357-eeeaeabe18e4","date":"2026-10-23","time":"14:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-24T13:28:50.348+00:00"},
+  {"id":"cut_mvmfpxgf_cy4d0xz","clientId":"1009e4ed-e6e9-4efd-826b-7e9ebe4778a2","date":"2026-10-23","time":"15:30","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-24T13:28:42.399+00:00"},
+  {"id":"cut_mvmfprah_487md7x","clientId":"e5d795a2-93ee-4c21-86ed-22d53f310270","date":"2026-10-23","time":"16:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-24T13:28:34.41+00:00"},
+  {"id":"cut_mvt31qiw_x1c7hb7","clientId":"532b0c1a-87be-4ff8-af18-f2095870dba0","date":"2026-10-28","time":"17:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-29T05:08:21.512+00:00"},
+  {"id":"cut_mvvomxzs_04yq2jn","clientId":"5cda8334-313f-453a-83bd-51f2f182e21f","date":"2026-10-29","time":"11:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-10-31T00:48:15.256+00:00"},
+  {"id":"cut_mw6dtkvc_ak45cph","clientId":"04845c66-a952-4d23-883a-35729a260b49","date":"2026-11-05","time":"10:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-07T12:30:57+00:00"},
+  {"id":"cut_mw6dtqoc_pdy24ze","clientId":"84278f04-26e4-4762-b60c-f8873680c680","date":"2026-11-06","time":"11:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-07T12:31:04.524+00:00"},
+  {"id":"cut_mwaop1ih_pz62p7i","clientId":"0fcd3d97-d4f4-4911-9690-6a98f6c2d115","date":"2026-11-07","time":"18:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-10T12:46:25.769+00:00"},
+  {"id":"cut_mwtmiscc_f87x8su","clientId":"f9683f94-b4ff-4f2a-baff-edef1328fa08","date":"2026-11-11","time":"10:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-23T18:53:12.06+00:00"},
+  {"id":"cut_mwtmieuj_qgz0wtg","clientId":"84278f04-26e4-4762-b60c-f8873680c680","date":"2026-11-20","time":"11:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-23T18:52:54.572+00:00"},
+  {"id":"cut_mwy7jnqx_mu2vags","clientId":"e5d795a2-93ee-4c21-86ed-22d53f310270","date":"2026-11-24","time":"14:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-26T23:52:49.401+00:00"},
+  {"id":"cut_mwy7jl03_ae2tg5a","clientId":"b06127fd-3dc4-488d-aad2-18b18f0ca181","date":"2026-11-25","time":"12:30","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-26T23:52:45.843+00:00"},
+  {"id":"cut_mwy7jfuo_2sqljdd","clientId":"8feb2234-86c4-4d62-bb62-050ad73ac6ef","date":"2026-11-25","time":"16:30","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-26T23:52:39.168+00:00"},
+  {"id":"cut_mwwzby6v_cdcbxjq","clientId":"54002dd6-b865-400d-af33-74398646b184","date":"2026-11-25","time":"18:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-26T03:15:06.583+00:00"},
+  {"id":"cut_mx2uda8a_8fdha0r","clientId":"1009e4ed-e6e9-4efd-826b-7e9ebe4778a2","date":"2026-11-27","time":"13:30","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-30T05:42:47.818+00:00"},
+  {"id":"cut_mx2ud6v6_r807n6d","clientId":"7726f398-0080-42bb-966c-05b24bcdbc7b","date":"2026-11-27","time":"16:00","service":"Corte completo","price":12000,"discountPercent":0,"rewardCycle":null,"createdAt":"2026-11-30T05:42:43.458+00:00"}
+];
+const RECOVERED_FLAG='brussy_historial_recuperado_20261202';
+function aplicarHistorialRecuperado(){
+  try{
+    let yaAplicado=false;
+    try{ yaAplicado=!!localStorage.getItem(RECOVERED_FLAG); }catch(_){ }
+    if(yaAplicado)return;
+    const have=new Set(state.cuts.map(c=>c.id));
+    const add=RECOVERED_CUTS.filter(c=>!have.has(c.id)).map(c=>({...c}));
+    if(add.length){ state.cuts=state.cuts.concat(add); saveState(); }
+    try{ localStorage.setItem(RECOVERED_FLAG,'1'); }catch(_){ }
+  }catch(e){ console.warn('No se pudo aplicar el historial recuperado:',e); }
+}
 renderAll();
-restaurarRespaldoSiHaceFalta();
+restaurarRespaldoSiHaceFalta().catch(()=>{}).then(aplicarHistorialRecuperado);
 startCloudSync();
 </script>
 </body>
